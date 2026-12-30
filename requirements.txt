@@ -1,0 +1,12 @@
+numpy
+scipy
+pandas
+matplotlib
+pillow
+opencv-python-headless
+scikit-image
+networkx
+skan
+torch
+huggingface_hub
+requests
